@@ -1,0 +1,19 @@
+index.html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>HYPER Space Games</title>
+  </head>
+  <body>
+    <h1>Hello World!</h1>
+    <p>Welcome to HYPER Space Games.</p>
+  </body>
+</html>
+- Hyper-Space-games/
+  - index.html
+  - css/
+    - style.css
+  - js/
+    - script.js
+  - images/
+    - logo.png
